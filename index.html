@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen · 3D Digital Artist</title>
+  <meta name="description" content="Lumen — 独立 3D 数字艺术家，主攻角色设计、概念雕塑与虚拟制片。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=Noto+Serif+SC:wght@300;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 背景：动态光晕 -->
+  <div class="ambient">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- 导航 -->
+  <nav class="nav glass">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-mark"></span>
+        <span class="brand-name">LUMEN</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">关于</a></li>
+        <li><a href="#works">作品</a></li>
+        <li><a href="#journey">历程</a></li>
+        <li><a href="#future">未来</a></li>
+        <li><a href="#contact" class="nav-cta">联系</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero-content reveal">
+      <p class="hero-eyebrow">3D DIGITAL ARTIST · PORTFOLIO 2026</p>
+      <h1 class="hero-title">
+        在像素与<br/>
+        <span class="gradient-text">光影之间</span><br/>
+        雕刻想象。
+      </h1>
+      <p class="hero-sub">
+        我是 <strong>Lumen</strong>，独立 3D 数字艺术家。<br/>
+        专注于角色设计、概念雕塑与沉浸式虚拟视觉。
+      </p>
+      <div class="hero-cta">
+        <a href="#works" class="btn btn-primary">查看作品</a>
+        <a href="#contact" class="btn btn-ghost">合作洽谈 →</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">01 / ABOUT</span>
+        <h2 class="section-title">个人简介</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-portrait reveal">
+          <div class="portrait-frame">
+            <div class="portrait-inner">
+              <div class="portrait-hologram"></div>
+            </div>
+            <div class="portrait-meta">
+              <span>LUMEN · 3D ARTIST</span>
+              <span>SHANGHAI · CN</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="lead">
+            从业 <strong>8 年</strong>，深耕数字雕塑与游戏影视美术领域，
+            相信"形态即叙事"。
+          </p>
+          <p>
+            擅长 ZBrush、Blender、Houdini 全流程，
+            将传统雕塑的体感与实时渲染的精度结合，
+            创造兼具叙事张力和工业质感的三维形象。
+          </p>
+          <ul class="about-meta">
+            <li><span>主攻</span><strong>角色 / 概念雕塑 / 虚拟制片</strong></li>
+            <li><span>工具</span><strong>ZBrush · Blender · Houdini · UE5</strong></li>
+            <li><span>风格</span><strong>末世机能 / 东方幻想 / 极简工业</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品展示 -->
+  <section id="works" class="section section-dark">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">02 / WORKS</span>
+        <h2 class="section-title">作品展示</h2>
+        <p class="section-desc">精选近年代表作品 · 涵盖角色、场景与商业合作。</p>
+      </div>
+
+      <div class="works-grid">
+        <article class="work-card reveal" data-tag="角色设计">
+          <div class="work-media" style="--accent: #ff7a45;">
+            <div class="work-shape shape-1"></div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">角色设计</span>
+            <h3>《荒墟守卫》</h3>
+            <p>末世机能武士 · 4 周 · 个人创作</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-tag="概念雕塑">
+          <div class="work-media" style="--accent: #4f9bff;">
+            <div class="work-shape shape-2"></div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">概念雕塑</span>
+            <h3>《深海回响》</h3>
+            <p>生物机械混合体 · 6 周 · 商业项目</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-tag="虚拟制片">
+          <div class="work-media" style="--accent: #b66dff;">
+            <div class="work-shape shape-3"></div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">虚拟制片</span>
+            <h3>《云上城寨》</h3>
+            <p>虚拟拍摄场景 · 3 个月 · 影视合作</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-tag="角色设计">
+          <div class="work-media" style="--accent: #36e0a7;">
+            <div class="work-shape shape-4"></div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">角色设计</span>
+            <h3>《灵枢》</h3>
+            <p>东方幻想神祇 · 5 周 · 个人创作</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-tag="场景">
+          <div class="work-media" style="--accent: #ffb547;">
+            <div class="work-shape shape-5"></div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">场景</span>
+            <h3>《锈色黎明》</h3>
+            <p>工业遗迹场景 · 8 周 · 游戏合作</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-tag="商业">
+          <div class="work-media" style="--accent: #ff5d8f;">
+            <div class="work-shape shape-6"></div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">商业广告</span>
+            <h3>《未来运动》</h3>
+            <p>运动品牌 KV · 2 周 · 商业合作</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工作经历 -->
+  <section id="journey" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">03 / JOURNEY</span>
+        <h2 class="section-title">工作经历</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="time-dot"></div>
+          <div class="time-year">2024 — 现在</div>
+          <div class="time-body">
+            <h3>独立艺术家 / Freelance</h3>
+            <p>服务全球客户，参与 3A 游戏、影视制片、品牌广告等数字资产制作。</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="time-dot"></div>
+          <div class="time-year">2021 — 2024</div>
+          <div class="time-body">
+            <h3>星岚工作室 · 高级 3D 艺术家</h3>
+            <p>主导《云上城寨》《锈色黎明》等项目角色与场景制作，建立工作室 PBR 材质标准。</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="time-dot"></div>
+          <div class="time-year">2018 — 2021</div>
+          <div class="time-body">
+            <h3>次元矩阵 · 3D 角色设计师</h3>
+            <p>参与两款开放世界游戏角色开发，积累次世代写实角色全流程经验。</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="time-dot"></div>
+          <div class="time-year">2016 — 2018</div>
+          <div class="time-body">
+            <h3>学院深造 · 数字媒体艺术</h3>
+            <p>系统学习雕塑、解剖与数字建模，作品《灵枢》获学院年度金奖。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作历程 / 创作理念 -->
+  <section id="philosophy" class="section section-quote">
+    <div class="container">
+      <div class="quote-wrap reveal">
+        <span class="quote-mark">"</span>
+        <p class="quote-text">
+          每一个像素都是一次选择。<br/>
+          我希望我的作品，能让人停下来三秒——<br/>
+          然后，被某个细节击中。
+        </p>
+        <p class="quote-author">— Lumen · 创作理念</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 未来展望 -->
+  <section id="future" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">04 / FUTURE</span>
+        <h2 class="section-title">未来展望</h2>
+        <p class="section-desc">从工具使用者到工具创造者，从单帧画面到沉浸叙事。</p>
+      </div>
+
+      <div class="future-grid">
+        <div class="future-card reveal">
+          <div class="future-num">01</div>
+          <h3>实时虚拟制片</h3>
+          <p>深耕 UE5 + LED 虚拟拍摄流程，探索电影级实时可视化。</p>
+        </div>
+        <div class="future-card reveal">
+          <div class="future-num">02</div>
+          <h3>AI 辅助创作</h3>
+          <p>将 AI 作为灵感放大器，而非替代品，坚守手工质感底线。</p>
+        </div>
+        <div class="future-card reveal">
+          <div class="future-num">03</div>
+          <h3>个人 IP 长片</h3>
+          <p>筹备原创奇幻短片《灵枢 · 破晓》，预计 2027 年发布。</p>
+        </div>
+        <div class="future-card reveal">
+          <div class="future-num">04</div>
+          <h3>教学与开源</h3>
+          <p>发布雕塑全流程教程，让更多创作者进入 3D 世界。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" class="section section-cta">
+    <div class="container">
+      <div class="cta-wrap reveal">
+        <span class="section-tag">05 / CONTACT</span>
+        <h2 class="cta-title">
+          想一起<br/>
+          <span class="gradient-text">创造点什么？</span>
+        </h2>
+        <p class="cta-sub">项目合作 / 委托创作 / 讲座邀约，欢迎随时联系。</p>
+        <div class="cta-actions">
+          <a href="mailto:hello@lumen.art" class="btn btn-primary">hello@lumen.art</a>
+          <a href="#" class="btn btn-ghost">下载简历 (PDF) →</a>
+        </div>
+
+        <div class="socials">
+          <a href="#">ArtStation</a>
+          <a href="#">Behance</a>
+          <a href="#">Instagram</a>
+          <a href="#">B站</a>
+          <a href="#">微信</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Lumen Studio. All rights reserved.</span>
+      <span>Made with pixels & patience.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
